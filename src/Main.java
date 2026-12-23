@@ -9,8 +9,8 @@ public class Main {
         //Find even numbers from a list
 
         List<Integer> numbers = Arrays.asList(10, 15, 20, 25, 30, 35);
-        List<Integer> ff=numbers.stream().filter(n -> n%2==0).collect(Collectors.toList());
-        System.out.println(ff);
+        List<Integer> fffff=numbers.stream().filter(n -> n%2==0).collect(Collectors.toList());
+        System.out.println(fffff);
 
         // Find odd numbers
 
