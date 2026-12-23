@@ -15,8 +15,8 @@ public class Main {
         // Find odd numbers
 
         List<Integer> number = Arrays.asList(10, 15, 20, 25, 30, 35);
-        List<Integer> ggs=number.stream().filter(p-> p%2!=0).collect(Collectors.toList());
-        System.out.println(ggs);
+        List<Integer> ggs1s=number.stream().filter(p-> p%2!=0).collect(Collectors.toList());
+        System.out.println(ggs1s);
 
         //Square each number
 
